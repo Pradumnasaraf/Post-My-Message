@@ -1,3 +1,12 @@
+## [1.6.1](https://github.com/Pradumnasaraf/Post-My-Message/compare/v1.6.0...v1.6.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** use GITHUB_TOKEN for releases and start publish workflows directly ([#108](https://github.com/Pradumnasaraf/Post-My-Message/issues/108)) ([3070734](https://github.com/Pradumnasaraf/Post-My-Message/commit/3070734387bb4931973f6358009cf578e8cdd49b))
+
+
+
 # [1.6.0](https://github.com/Pradumnasaraf/Post-My-Message/compare/v1.5.2...v1.6.0) (2023-06-26)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * Added config file support ([afaeefe](https://github.com/Pradumnasaraf/Post-My-Message/commit/afaeefed7e26308ef4559b7d1f2adc8f8ea0d436))
-
-
-
-# [1.4.0](https://github.com/Pradumnasaraf/Post-My-Message/compare/v1.3.0...v1.4.0) (2023-02-09)
-
-
-### Features
-
-* dockerize and add compose ([#3](https://github.com/Pradumnasaraf/Post-My-Message/issues/3)) ([c67e9f6](https://github.com/Pradumnasaraf/Post-My-Message/commit/c67e9f603b2bded87726324be14054d2b987474a))
 
 
 
